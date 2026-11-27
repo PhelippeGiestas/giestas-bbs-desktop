@@ -1,0 +1,20 @@
+# Protect proprietary source code, compiled binaries, and credentials
+*.py
+*.js
+*.pyx
+*.c
+*.h
+*.so
+*.deb
+*.snap
+*.run
+*.tar.gz
+*.cast
+*.env
+.git-credentials
+id_*
+*.pem
+*.key
+__pycache__/
+build/
+dist/
